@@ -1,0 +1,70 @@
+# ---------- Unity generated (rebuilt automatically, never commit) ----------
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Keep .meta files: they link assets to scripts
+!/[Aa]ssets/**/*.meta
+
+# ---------- IDE files ----------
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.tmp
+
+# ---------- Builds and crash files ----------
+*.apk
+*.aab
+*.app
+*.unitypackage
+*.unitypackage.meta
+sysinfo.txt
+mono_crash.*
+crashlytics-build.properties
+
+# ---------- Asset Store content (license forbids redistribution) ----------
+/[Aa]ssets/Flooded_Grounds/
+/[Aa]ssets/Flooded_Grounds.meta
+
+# ---------- ML training data (thousands of files; delete these 2 lines to share it) ----------
+/CinematicTrainingData/
+/[Aa]ssets/CinematicTrainingData*
+
+# ---------- Python ----------
+__pycache__/
+*.pyc
+.venv/
+
+# ---------- OS ----------
+Thumbs.db
+desktop.ini
+.DS_Store
+# ---------- Test and screenshot assets (third-party, not part of the tool) ----------
+/[Aa]ssets/Butcher/
+/[Aa]ssets/Butcher.meta
+/[Aa]ssets/Cursed Priest/
+/[Aa]ssets/Cursed Priest.meta
+/[Aa]ssets/_TerrainAutoUpgrade/
+/[Aa]ssets/_TerrainAutoUpgrade.meta
+
+# ---------- URP template filler ----------
+/[Aa]ssets/TutorialInfo/
+/[Aa]ssets/TutorialInfo.meta
+/[Aa]ssets/Readme.asset
+/[Aa]ssets/Readme.asset.meta
